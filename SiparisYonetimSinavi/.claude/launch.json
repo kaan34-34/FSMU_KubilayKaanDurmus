@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "NotificationApi",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["DOTNET_ROLL_FORWARD=LatestMajor", "dotnet", "run", "--project", "src/NotificationApi"],
+      "port": 5049
+    },
+    {
+      "name": "OrderApi",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["DOTNET_ROLL_FORWARD=LatestMajor", "dotnet", "run", "--project", "src/OrderApi"],
+      "port": 5080
+    }
+  ]
+}
